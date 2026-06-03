@@ -1,0 +1,274 @@
+80–20 plan = focus on the **smallest set of tools and concepts that deliver maximum employability across all analyst roles** (Data, Business, Reporting, Operations, MIS).
+
+You will not master everything. You will cover **only high-frequency tasks used in real jobs**.
+
+***
+
+# CORE PRINCIPLE
+
+Across all analyst roles, **80% of work reduces to:**
+
+* Cleaning data
+* Aggregating data
+* Creating reports/dashboard
+* Identifying trends
+* Explaining business impact
+
+Tools are secondary. Execution is primary.
+
+***
+
+# TOOL STACK (MINIMAL, HIGH IMPACT)
+
+Do not expand beyond this:
+
+* Excel (advanced usage)
+* SQL (core queries only)
+* Power BI (one BI tool)
+* Python (only Pandas basics)
+
+That is sufficient for all five roles.
+
+***
+
+# 4-WEEK 80–20 LEARNING PLAN (WEEKENDS ONLY)
+
+***
+
+# WEEK 1 — EXCEL (HIGH DOMINANCE SKILL)
+
+### Focus: 80% of Excel work used in jobs
+
+### Learn only:
+
+* Pivot Tables (grouping, summarizing, slicers)
+* Lookup: XLOOKUP or INDEX-MATCH
+* Basic formulas: IF, COUNTIF, SUMIF
+* Data cleaning:
+  * remove duplicates
+  * text to columns
+  * handling blanks
+* Basic charts
+
+### Ignore:
+
+* Macros
+* VBA
+* Complex formulas beyond business use
+
+### Output:
+
+* One dashboard:
+  * sales summary
+  * customer analysis
+  * overdue accounts pattern
+
+### Why this matters:
+
+Excel alone can qualify you for:
+
+* MIS Analyst
+* Reporting Analyst
+* Operations Analyst
+
+***
+
+# WEEK 2 — SQL (QUERY THINKING)
+
+### Focus: writing queries that answer business questions
+
+### Learn only:
+
+* SELECT
+* WHERE
+* GROUP BY
+* ORDER BY
+* LIMIT
+* Aggregations: SUM, COUNT, AVG
+* JOIN (INNER, LEFT only)
+
+### Ignore:
+
+* Stored procedures
+* Indexing theory
+* Optimization
+* Advanced window functions (optional)
+
+### Practice mindset:
+
+Convert business questions into queries:
+
+Example:
+
+* “Which customers are defaulting frequently?”
+* “Which region has highest overdue?”
+
+### Output:
+
+* 15–20 SQL queries solving:
+  * sales analysis
+  * customer behavior
+  * payment patterns
+
+### Why this matters:
+
+SQL is the **core screening skill** for:
+
+* Data Analyst
+* Business Analyst
+
+***
+
+# WEEK 3 — POWER BI (VISUALIZATION + REPORTING)
+
+### Focus: dashboard creation, not tool mastery
+
+### Learn only:
+
+* Import data
+* Relationships
+* Basic visuals:
+  * bar
+  * line
+  * card
+  * table
+* Filters and slicers
+* One DAX concept:
+  * SUM / COUNT measures
+
+### Ignore:
+
+* Advanced DAX
+* Custom visuals
+* Deep modeling theory
+
+### Output:
+
+Create 2 dashboards:
+
+1. Sales performance
+2. Delinquency / operations dashboard (aligned with your job)
+
+### Why this matters:
+
+This covers:
+
+* Reporting Analyst
+* MIS Analyst
+* Data Analyst roles
+
+***
+
+# WEEK 4 — PYTHON (MINIMAL EDA + FINAL PROJECT)
+
+### Focus: Understand data manipulation, not programming
+
+### Learn only:
+
+* pandas:
+  * read\_csv
+  * head()
+  * filter
+  * groupby
+* Basic plots:
+  * bar
+  * heatmap
+
+### Ignore:
+
+* Classes
+* OOP
+* Complex scripting
+* Libraries beyond pandas/seaborn
+
+### Output:
+
+* One notebook:
+  * load dataset
+  * clean it
+  * analyze it
+  * plot insights
+
+***
+
+# FINAL PROJECT (MANDATORY)
+
+Single project combining all:
+
+### Dataset:
+
+Sales / finance / customer data
+
+### Do:
+
+* Clean in Excel or Python
+* Query in SQL
+* Visualize in Power BI
+
+### Show:
+
+* 3–5 insights
+* 2 dashboards
+* 1 summary document
+
+This is your **proof of capability**.
+
+***
+
+# WHAT THIS PLAN ENABLES
+
+After completion, you can apply for:
+
+### Data Analyst
+
+* SQL + Power BI + Excel
+
+### Business Analyst
+
+* Problem solving + documentation + SQL basics
+
+### Reporting Analyst
+
+* Excel + dashboards
+
+### Operations Analyst
+
+* Process + KPI + trend insight
+
+### MIS Analyst
+
+* Excel heavy + reporting + tracking
+
+***
+
+# CRITICAL CONSTRAINT
+
+Do not:
+
+* Learn everything
+* Jump between tools
+* Watch excessive tutorials
+* Delay projects
+
+***
+
+# EXECUTION RULE
+
+Each weekend must end with:
+
+* A working output
+* A visible artifact (dashboard / file / notebook)
+
+No output = no progress.
+
+***
+
+# RESULT
+
+This plan builds:
+
+* Tool familiarity
+* Business analysis mindset
+* Portfolio credibility
+
+That combination is sufficient for entry-level analyst hiring across all listed roles.
